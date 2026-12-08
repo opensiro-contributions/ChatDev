@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "id": "20261208T130927Z--owner-resume-chatdev",
+  "recorded_at": "2026-12-08T13:09:27Z",
+  "actor": "owner (current conversation)",
+  "kind": "DECISION",
+  "decision": "RESUME",
+  "evidence_urls": [],
+  "previous_attention": "DORMANT",
+  "previous_owner_control": "PAUSE",
+  "attention": "ACTIVE",
+  "owner_control": "ALLOW",
+  "next_action": "Prepare existing ChatDev #714 comment for separate exact publication approval; no external POST authorized."
+}

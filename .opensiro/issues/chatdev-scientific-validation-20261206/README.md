@@ -19,11 +19,11 @@
 
 ## Operational boundary
 
-The fork is verified against OpenBMB/ChatDev and its main HEAD. The fork's GitHub Issues are disabled; they will not be enabled. Existing original Issue #714 is the preferred discussion destination, but the response is only a draft.
+The fork is verified against OpenBMB/ChatDev and its main HEAD. The fork's GitHub Issues are disabled; they will not be enabled. Existing original Issue #714 is the preferred discussion destination, and the approved response has been sent and independently read back.
 
 Initial DORMANT/PAUSE was superseded by explicit owner RESUME on 2026-12-08, commit 6470bd852b1c3d287d99904c877d833e09dd0660. ACTIVE/ALLOW authorizes scoped roadmap preparation, not external publication.
 
-No public Issue, original comment, PR, code change, Index reassessment or grade change is included. The exact comment awaits separate approval. No .opensiro/contributions record is created because this is research-only.
+The separately approved original Issue comment was sent on 2026-12-08. See [publication receipt](publication-receipt.md) for exact comment identity and hashes. No new Issue, PR, code change, Index reassessment or grade change is included. No .opensiro/contributions record is created because this is research-only.
 
 Canonical file paths: [issue.md](issue.md), [constructor-sufficiency.md](constructor-sufficiency.md), [roadmap.md](roadmap.md).
 

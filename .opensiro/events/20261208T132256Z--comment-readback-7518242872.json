@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "id": "20261208T132256Z--comment-readback-7518242872",
+  "recorded_at": "2026-12-08T13:22:56Z",
+  "actor": "agent via Siro VM (owner-approved)",
+  "kind": "COMMENT_READBACK",
+  "decision": "ORIGINAL_ISSUE_COMMENT_PUBLISHED_VERIFIED",
+  "case_id": "chatdev-scientific-validation-20261206",
+  "comment_id": 7518242872,
+  "comment_url": "https://github.com/OpenBMB/ChatDev/issues/714#issuecomment-7518242872",
+  "destination": "https://github.com/OpenBMB/ChatDev/issues/714",
+  "publisher": "xLagerFeuer",
+  "body_sha256": "5c07ef25845e5607154603515b24c27b80355299fc3d25bd2026c8ba666d971c",
+  "approved_meta_sha": "1195865fa8cf4de331e54a297437d1f9f2237e1b",
+  "evidence_urls": [
+    "https://github.com/OpenBMB/ChatDev/issues/714#issuecomment-7518242872"
+  ],
+  "next_action": "Observe original thread; no additional publication or product implementation authorized."
+}

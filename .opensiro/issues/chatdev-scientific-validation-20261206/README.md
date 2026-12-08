@@ -15,16 +15,16 @@
 - [Human proposal](issue.md)
 - [Technical construction contract](constructor-sufficiency.md)
 - [Canonical decision receipt](roadmap.md)
-- [Draft response to original Issue #714](original-issue-draft.md)
+- [Draft response to original Issue #714](maintainer-comment-draft.md)
 
 ## Operational boundary
 
 The fork is verified against OpenBMB/ChatDev and its main HEAD. The fork's GitHub Issues are disabled; they will not be enabled. Existing original Issue #714 is the preferred discussion destination, but the response is only a draft.
 
-Initial metadata state is DORMANT / PAUSE. ChatDev is not part of the Upstream #58 issue-queue grant, so no ACTIVE/ALLOW event is inferred. No event is fabricated; last_event_id is null. The standing fork-creation instruction authorizes this first metadata bootstrap only. Further case writes require attributable owner RESUME/ALLOW.
+Initial DORMANT/PAUSE was superseded by explicit owner RESUME on 2026-12-08, commit 6470bd852b1c3d287d99904c877d833e09dd0660. ACTIVE/ALLOW authorizes scoped roadmap preparation, not external publication.
 
-No public Issue, original comment, PR, code change, Index reassessment or grade change is included. No .opensiro/contributions record is created because this is research-only.
+No public Issue, original comment, PR, code change, Index reassessment or grade change is included. The exact comment awaits separate approval. No .opensiro/contributions record is created because this is research-only.
 
 Canonical file paths: [issue.md](issue.md), [constructor-sufficiency.md](constructor-sufficiency.md), [roadmap.md](roadmap.md).
 
-- [Exact original Issue #714 comment body](original-issue-comment-body.md)
+- [Exact original Issue #714 comment body](maintainer-comment-draft.md)

@@ -46,6 +46,14 @@
 - Repository-wide source map: README.md; yaml_instance/deep_research_v1.yaml; deep_research_executor_sub.yaml; demo_mcp.yaml; demo_loop_counter.yaml; demo_loop_timer.yaml; runtime/node/executor/python_executor.py; utils/code_execution.py; workflow/hooks/workspace_artifact.py; server/services/artifact_events.py; workflow/runtime/result_archiver.py; docs/user_guide/en/workflow_authoring.md; docs/user_guide/en/modules/tooling/mcp.md; .github/workflows/validate-yamls.yml; current tests and open Issues/PRs, all at original HEAD 464a681ba7bda869db97a50c5fa707c9a0fb57a0.
 - Priority rationale: S3* is the strongest source-grounded P0 because #714 is a direct user request and current source has a partial reviewer plus composable external-tool/graph seams; S3 lacks a concrete current-management task, S4 remains task-local, and S5 is parent-reserved.
 
+- Publication review source HEAD: 464a681ba7bda869db97a50c5fa707c9a0fb57a0
+- Publication review action: original_issue_comment
+- Publication review destination: https://github.com/OpenBMB/ChatDev/issues/714
+- Publication review title SHA256: a49e2e51e4c0b28167cf6cf889470b2294a8719407147c78c940396c083d1a77
+- Publication review history SHA256: 561aff6646c894003838fbb14f97c5254007e410e17136ef08dd6d0b145937ce
+- Publication review resolution: REUSE_EXISTING
+- Publication review rationale: On 2026-12-08, bounded gh discovery for the verified ChatDev fork and named archive found zero recorded publications, zero search errors and one overlap: https://github.com/OpenBMB/ChatDev/issues/714. Direct readback confirms OPEN, unlocked, zero comments, Issues enabled and Discussions disabled; publisher xLagerFeuer. The existing issue already requests independent execution and evidence gating. The additive reply supplies concrete shipped YAML/MCP/Python seams, their isolation limits, and the open async MCP dependency https://github.com/OpenBMB/ChatDev/pull/713. No separate Issue or global novelty is claimed. HISTORY_UNVERIFIED is the conservative non-original-Issue classifier; direct existing-thread review supplements it, not a waiver. Original HEAD and accepted assessment blob unchanged. Owner RESUME recorded 2026-12-08; publication still requires exact consent.
+
 ## Identity and pins
 
 The current accepted Index row is chatdev / OpenBMB/ChatDev, status included, with historical review ref 4fb2db0ea90375ce1059f44fe03ffbd191a7a169. The accepted assessment is pinned in Index main 042d1184dc00f41df41165aff670e0be1fbc9c22; its blob SHA is cd9d1d08694aa812143914b1cbc06a26f59b0339. This vector is historical evidence, not a current-HEAD grade.
@@ -60,11 +68,11 @@ The selector ran from Upstream main 570e3cfc4dffa5e9ef7b6e519f336262779b7598 / p
 
 The original repository declares Apache-2.0. README.md welcomes community Issues and Pull Requests, including new workflow templates. No repository-level CONTRIBUTING, CLA, DCO, CODE_OF_CONDUCT, SECURITY, AGENTS.md, pull-request template or issue-template file was found in the inspected current tree. No explicit AI-contribution policy or human-only attestation was found; absence is not a permission grant. Prior merged community PRs show an external contribution route, but maintainers retain review and merge authority.
 
-The original has Issues enabled. Existing Issue #714 is the correct discussion object, is open and had zero comments at observation. Do not create a duplicate original Issue. A source-grounded response is drafted in original-issue-draft.md and is not published.
+The original has Issues enabled. Existing Issue #714 is the correct discussion object, is open and had zero comments at observation. Do not create a duplicate original Issue. A source-grounded response is drafted in maintainer-comment-draft.md and is not published.
 
 The matching public fork opensiro-contributions/ChatDev is verified as a fork of OpenBMB/ChatDev, with default branch main, admin/push permission and default HEAD equal to the pinned original HEAD. The fork has has_issues=false; do not enable Issues. Its opensiro/meta branch was absent before bootstrap. No matching case folder or alternate-named fork-local case was found.
 
-This is a newly selected candidate, not an admitted Upstream #58 issue-queue case. The #58 ACTIVE/ALLOW decision does not apply. Initial state is DORMANT / PAUSE, with no fabricated owner event and last_event_id=null. The standing fork-creation instruction authorizes this first metadata bootstrap only. Further case writes require attributable owner RESUME/ALLOW. No public Issue, original comment, PR, implementation, Index edit or authority grant is authorized here.
+This is a newly selected candidate, not an admitted Upstream #58 issue-queue case. The #58 ACTIVE/ALLOW decision does not apply. Initial state is DORMANT / PAUSE, with no fabricated owner event and last_event_id=null. The standing fork-creation instruction authorizes this first metadata bootstrap only. Owner RESUME on 2026-12-08 set ACTIVE/ALLOW in commit 6470bd852b1c3d287d99904c877d833e09dd0660. This authorizes scoped roadmap preparation only; no original comment, public fork Issue, PR, implementation or Index edit is authorized.
 
 ## Existing work / overlap
 
@@ -162,7 +170,7 @@ Cost status is NOT_MEASURED. No claim is made that the template reduces engineer
 
 This initial metadata bootstrap stores the four canonical case files and .opensiro/state.json on opensiro/meta. It does not create a product-code branch, .opensiro/contributions record, original Issue, public fork Issue, PR, comment, release or Index change.
 
-The matching fork has Issues disabled (has_issues=false); do not enable them. Existing original Issue #714 is the preferred discussion destination, but original-issue-draft.md is only a prepared comment. No outward communication is approved. The case starts DORMANT/PAUSE because the #58 issue-queue ACTIVE/ALLOW grant does not cover this newly selected candidate. Further case writes and external actions require attributable owner RESUME/ALLOW and their own exact publication approval.
+The matching fork has Issues disabled (has_issues=false); do not enable them. Existing original Issue #714 is the preferred discussion destination, and maintainer-comment-draft.md is the exact unapproved comment. The initial DORMANT/PAUSE was superseded by the explicit 2026-12-08 owner RESUME. External publication requires separate exact approval.
 
 An Index reassessment is recommended because the accepted review is older than 30 days and current Profile/Methodology versions have advanced. Index owns that reassessment; this roadmap neither performs nor implies it.
 

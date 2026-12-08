@@ -37,7 +37,7 @@
 
 **On-top distinctness:** Track A supplies orchestration primitives and an editorial reviewer, but the inspected shipped path does not combine separate evaluation-data custody, independent execution, immutable evidence and fail-closed report release. Track B adds one first-party reference workflow, not a second reviewer prompt or new runtime API. The original #714 request is a starting point for the example, not maintainer endorsement.
 
-**Source ambiguity / rights blockers:** Apache-2.0 is declared and README welcomes community PRs. No repository-level CLA/DCO, CONTRIBUTING, AI policy, human-only attestation or issue template was found in the inspected tree; absence is not a grant of rights. Remote MCP has a known open integration issue. The matching fork has Issues disabled and starts DORMANT/PAUSE; no external publication or follow-on metadata write is authorized.
+**Source ambiguity / rights blockers:** Apache-2.0 is declared and README welcomes community PRs. No repository-level CLA/DCO, CONTRIBUTING, AI policy, human-only attestation or issue template was found in the inspected tree; absence is not a grant of rights. Remote MCP has a known open integration issue. The matching fork has Issues disabled. Explicit owner RESUME on 2026-12-08 set ACTIVE/ALLOW for roadmap preparation; no external publication is authorized.
 
 ## 3. Minimal complete S3* first-party C construction
 
@@ -101,7 +101,7 @@ GO + NEEDS_EVIDENCE is valid here: the source-grounded proposed C constructor is
 **Ownership of truth:** Profile owns VSM semantics; Skills owns classification method; Index owns accepted assessments and future grade changes; OpenBMB/ChatDev maintainers own implementation and adoption decisions; the external validator owner controls its data custody and execution; roadmap.md owns this case's structured research decisions.
 
 **Cost status:** NOT_MEASURED.
-**Next permitted action:** The initial case bootstrap is the only authorized metadata write. The fork starts DORMANT/PAUSE because the #58 issue-queue grant does not cover this candidate. Further case writes require attributable owner RESUME/ALLOW. Original Issue #714 comment publication requires separate exact approval; the matching fork has Issues disabled and they must not be enabled.
+**Next permitted action:** The owner RESUME recorded on 2026-12-08 authorizes scoped roadmap preparation and reconciliation (commit 6470bd852b1c3d287d99904c877d833e09dd0660). Original Issue #714 comment publication requires separate exact approval; the matching fork has Issues disabled and they must not be enabled.
 
 **Human backlink:** [issue.md](issue.md); **case receipt:** [roadmap.md](roadmap.md).
 

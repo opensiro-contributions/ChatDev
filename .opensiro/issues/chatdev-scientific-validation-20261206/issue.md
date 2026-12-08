@@ -82,7 +82,7 @@ The reference workflow must not silently fall back to the in-workflow Quality Re
 
 ## 6. Independent paths
 
-**Original-native contribution:** Keep the discussion in the existing OpenBMB/ChatDev#714 rather than opening a duplicate original Issue. A source-grounded response comment is drafted in original-issue-draft.md. It is not published and requires separate exact approval.
+**Original-native contribution:** Keep the discussion in the existing OpenBMB/ChatDev#714 rather than opening a duplicate original Issue. A source-grounded response comment is drafted in maintainer-comment-draft.md. It is not published and requires separate exact approval.
 
 **Profile / Skills:** No Profile or Methodology change is proposed. The current S3* distinction is applied as written: a routine checker or reviewer inside the same operational path is not automatically an independent audit.
 
@@ -101,7 +101,7 @@ The reference workflow must not silently fall back to the in-workflow Quality Re
 
 **Agent/developer handoff:** [constructor-sufficiency.md](constructor-sufficiency.md) and [roadmap.md](roadmap.md). Keep P0/P1/P2, target and verdict consistent across all case files.
 
-**Rights and publication:** Original license is Apache-2.0; README welcomes Issues and PRs. No repository-level CLA/DCO, CONTRIBUTING, AI policy, human-only attestation or issue template was found in the inspected tree. This is not a permission grant. The working fork has Issues disabled (has_issues=false); do not enable them. The case starts DORMANT/PAUSE because the #58 issue-queue ACTIVE/ALLOW grant does not cover this candidate. No public fork Issue, original comment, original PR, code change, Index edit or authority grant is approved. Further case writes require attributable owner RESUME/ALLOW; outward publication also requires exact current-conversation approval of destination, action and full text.
+**Rights and publication:** Original license is Apache-2.0; README welcomes Issues and PRs. No repository-level CLA/DCO, CONTRIBUTING, AI policy, human-only attestation or issue template was found in the inspected tree. This is not a permission grant. The working fork has Issues disabled (has_issues=false); do not enable them. The owner explicitly set ACTIVE/ALLOW on 2026-12-08 (commit 6470bd852b1c3d287d99904c877d833e09dd0660) for scoped roadmap preparation. No public fork Issue, original comment, original PR, product code change or Index edit is approved. Outward publication requires separate exact current-conversation approval of destination, action and full text.
 
 **AI disclosure:** Prepared with AI assistance; native tests, utility and independent human review are not presumed.
 
